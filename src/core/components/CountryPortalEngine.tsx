@@ -212,7 +212,6 @@ export const CountryPortalEngine: React.FC<{ config: PortalConfig }> = ({ config
             value={selectedRegion}
             onChange={(e) => handleSelectRegionDrill(e.target.value)}
             className="rounded-xl border border-neutral-700 bg-black px-3 py-2 text-xs text-neutral-200 focus:border-neutral-300 focus:outline-none"
-            
           >
             <option value="ALL">All States / Territories ({config.regions.length})</option>
             {config.regions.map((r) => (
